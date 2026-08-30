@@ -1,0 +1,19 @@
+{
+  "name": "neobrutalism-bio-page",
+  "version": "1.0.0",
+  "description": "Neobrutalism Link-in-Bio Page built with HTML, Vanilla JS, and Tailwind CSS",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node main.js"
+  },
+  "keywords": [
+    "neobrutalism",
+    "link-in-bio",
+    "tailwind",
+    "javascript",
+    "nodejs"
+  ],
+  "author": "Krisna Ady S",
+  "license": "ISC"
+}
