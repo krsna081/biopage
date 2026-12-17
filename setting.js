@@ -24,6 +24,28 @@ const CONFIG = {
   },
   links: [
     {
+      id: "payment-gateway",
+      title: "Payment Gateway",
+      description: "QRIS payment gateway with dynamic QR, API keys & webhooks",
+      url: "https://pg.zenitsuxd.cv",
+      icon: "fa-solid fa-qrcode",
+      bgColor: "bg-[#FF6B35]",
+      textColor: "text-black",
+      badge: "NEW",
+      badgeBg: "bg-black text-white"
+    },
+    {
+      id: "lyric-api",
+      title: "Lyric API",
+      description: "Render lyric videos from a song title — web studio & API",
+      url: "https://lyric.zenitsuxd.cv",
+      icon: "fa-solid fa-music",
+      bgColor: "bg-[#A3E635]",
+      textColor: "text-black",
+      badge: "NEW",
+      badgeBg: "bg-black text-white"
+    },
+    {
       id: "whatsapp-group",
       title: "WhatsApp Group Bot",
       description: "WhatsApp Group Bot Full Features",
